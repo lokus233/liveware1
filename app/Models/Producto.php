@@ -23,3 +23,4 @@ class Producto extends Model
         return $this->belongsTo(Proveedore::class, 'proveedore_id');
     }
 }
+// Un producto pertenece a una tienda y a un proveedor

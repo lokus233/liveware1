@@ -15,3 +15,5 @@ class Tienda extends Model
         return $this->hasMany(Producto::class);
     }
 }
+
+//Una tieneda puede tner muchos productos pero un producto pertenece a una tienda

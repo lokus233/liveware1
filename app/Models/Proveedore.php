@@ -16,3 +16,4 @@ class Proveedore extends Model
         return $this->hasMany(Producto::class);
     }
 }
+//Un proveedor puede tener muchos productos, pero un producto pertenece a un solo proveedor
